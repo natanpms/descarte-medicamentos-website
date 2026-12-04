@@ -221,12 +221,6 @@ export const METAS: {
     status: '74 respostas entre outubro e novembro de 2026',
     situacao: 'atingida',
   },
-  {
-    titulo: 'Mapear e divulgar pontos de recebimento da região',
-    meta: 'meta: 20 estabelecimentos consultados',
-    status: 'Divulgação feita em 4 stories e pelo mapa da EcoMed; o total consultado não está consolidado nesta base',
-    situacao: 'parcial',
-  },
 ]
 
 export const ODS = [

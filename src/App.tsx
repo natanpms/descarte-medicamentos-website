@@ -620,7 +620,11 @@ export default function App() {
         >
           <div className="grid gap-5 lg:grid-cols-2">
             {METAS.map((m, i) => (
-              <Reveal key={m.titulo} delay={(i % 2) * 0.08}>
+              <Reveal
+                key={m.titulo}
+                delay={(i % 2) * 0.08}
+                className={i === METAS.length - 1 && METAS.length % 2 ? 'lg:col-span-2' : ''}
+              >
                 <Card className="h-full">
                   <div className="flex items-start gap-3">
                     <span
